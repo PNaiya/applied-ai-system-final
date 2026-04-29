@@ -41,3 +41,7 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
+.env
+__pycache__/
+.pytest_cache/
+logs/session_log.jsonl
